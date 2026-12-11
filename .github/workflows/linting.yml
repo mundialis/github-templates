@@ -10,6 +10,7 @@ jobs:
   lint:
     uses: mundialis/github-workflows/.github/workflows/linting.yml@main
     with:
+      # only use superlinter as no python files are included
       black-version: ''
       flake8-version: ''
       pylint-version: ''
